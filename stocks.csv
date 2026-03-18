@@ -1,0 +1,120 @@
+"Symbol","Name","Exchange","Sector","Industry","SCTR","Universe","Close","Volume"
+"AAAU","Goldman Sachs Physical Gold","AMEX","","",96.9,"etf",49.310,1456101
+"AEHR","Aehr Test Systems","NASD","Technology","Semiconductors",91.8,"sml",37.090,944175
+"AG","First Majestic Silver Corp.","NYSE","Materials","Gold Mining",97.0,"lrg",21.740,16679789
+"AIRR","First Trust III RBA American Industrial Renaissance ETF","NASD","","",90.8,"etf",111.390,466709
+"ALB","Albemarle Corp.","NYSE","Materials","Specialty Chemicals",97.2,"lrg",166.320,1696455
+"AP","Ampco Pittsburgh Corp.","NYSE","Materials","Steel",96.2,"sml",6.630,1704318
+"ARIS","Aris Mining Corp.","NYSE","Materials","General Mining",95.7,"mid",18.630,2654357
+"ARMP","Armata Pharmaceuticals, Inc.","AMEX","Health Care","Biotechnology",98.5,"sml",9.610,13984
+"ATRO","Astronics Corp.","NASD","Industrial","Aerospace",93.0,"mid",70.260,374153
+"AUGO","Aura Minerals Inc.","NASD","Materials","Nonferrous Metals",98.3,"mid",78.890,421205
+"AXIA","AXIA Energia","NYSE","Utilities","Conventional Electricity",92.5,"lrg",11.110,2522792
+"BAR","GraniteShares Gold Trust Shares of Beneficial Interest","AMEX","","",96.9,"etf",49.240,296362
+"BITI","ProShares Short Bitcoin Strategy ETF","AMEX","","",94.6,"etf",24.350,1352986
+"BLTE","Belite Bio Inc.","NASD","Health Care","Pharmaceuticals",95.8,"sml",161.410,194157
+"BVN","Compania de Minas Buenaventura SA","NYSE","Materials","Gold Mining",94.2,"mid",36.240,737969
+"CGAU","Centerra Gold Inc.","NYSE","Materials","Gold Mining",96.4,"mid",18.450,2301222
+"CGEM","Cullinan Management Inc.","NASD","Health Care","Pharmaceuticals",95.1,"sml",13.440,569658
+"COPJ","Sprott Junior Copper Miners ETF","NASD","","",98.0,"etf",40.100,109068
+"COPP","Sprott Copper Miners ETF","NASD","","",95.3,"etf",36.080,113104
+"COPX","Global X Copper Miners ETF","NYSE","","",97.4,"etf",77.910,2202825
+"CPER","United States Copper Fund","AMEX","","",90.8,"etf",35.210,529666
+"ECO","Okeanis Eco Tankers Corp.","NYSE","Industrial","Marine Transportation",93.9,"mid",46.700,483292
+"ENTA","Enanta Pharmaceuticals, Inc.","NASD","Health Care","Biotechnology",90.5,"sml",13.270,133067
+"EPU","iShares MSCI All Peru Capped ETF","NYSE","","",97.3,"etf",81.810,55053
+"ERAS","Erasca Inc.","NASD","Health Care","Pharmaceuticals",99.8,"mid",13.360,5881617
+"FBRX","Forte Biosciences, Inc","NASD","Health Care","Biotechnology",94.4,"sml",26.440,156563
+"FDT","First Trust Developed Markets ex-US AlphaDEX Fund","NASD","","",92.8,"etf",89.440,70940
+"FDX","FedEx Corp.","NYSE","Industrial","Delivery Services",90.4,"lrg",354.660,1488933
+"FGDL","Franklin Responsibly Sourced Gold ETF","AMEX","","",96.7,"etf",66.620,18368
+"FLLA","Franklin FTSE Latin America ETF","AMEX","","",92.7,"etf",27.220,25380
+"GBUG","Sprott Active Gold & Silver Miners ETF","NASD","","",97.1,"etf",47.241,71909
+"GDE","WisdomTree Efficient Gold Plus Equity Strategy Fund","AMEX","","",95.3,"etf",68.250,97873
+"GDMN","WisdomTree Efficient Gold Plus Gold Miners Strategy Fund","AMEX","","",99.1,"etf",110.960,34996
+"GDX","VanEck Gold Miners ETF","NYSE","","",95.7,"etf",93.960,14877818
+"GDXJ","VanEck Junior Gold Miners ETF","NYSE","","",97.3,"etf",125.130,3958621
+"GLTR","abrdn Physical Precious Metals Basket Shares ETF","NYSE","","",98.5,"etf",232.670,75232
+"GLUE","Monte Rosa Therapeutics Inc.","NASD","Health Care","Biotechnology",95.4,"sml",16.030,1185530
+"GMOI","GMO International Value ETF","AMEX","","",91.4,"etf",36.200,31501
+"GOLD","Gold.com Inc.","NYSE","Materials","Gold Mining",91.3,"sml",47.890,471509
+"GPCR","Structure Therapeutics Inc.","NASD","Health Care","Pharmaceuticals",96.8,"mid",56.150,1096631
+"HL","Hecla Mining Co.","NYSE","Materials","Gold Mining",91.7,"lrg",19.620,12250610
+"HLF","Herbalife Nutrition Ltd.","NYSE","Consumer Staples","Food Products",91.3,"mid",15.550,769641
+"HSHP","Himalaya Shipping Ltd.","NYSE","Industrial","Marine Transportation",91.1,"sml",12.890,306199
+"HYMC","Hycroft Mining Holding Corporation","NASD","Materials","Gold Mining",99.7,"mid",40.280,2670828
+"IAG","IAMGOLD Corp.","NYSE","Materials","Gold Mining",92.4,"mid",19.400,5225483
+"IAU","iShares Gold Trust","NYSE","","",96.8,"etf",94.070,8918542
+"IAUI","NEOS ETF Trust - NEOS Gold High Income ETF","AMEX","","",94.9,"etf",61.340,147425
+"IAUM","iShares Gold Trust Micro","AMEX","","",97.0,"etf",49.830,2222590
+"IAUX","i-80 Gold Corp.","AMEX","","",91.6,"sml",1.620,5820722
+"IBIO","iBio Inc.","NASD","Health Care","Biotechnology",97.4,"sml",2.460,301626
+"IBRX","ImmunityBio, Inc.","NASD","Health Care","Biotechnology",98.6,"sml",8.210,28550607
+"ICOP","iShares Copper and Metals Mining ETF","NASD","","",95.6,"etf",47.630,100459
+"IDEQ","Lazard International Dynamic Equity ETF","AMEX","","",90.2,"etf",32.400,2217255
+"IEZ","iShares U.S. Oil Equipment & Services ETF","NYSE","","",98.7,"etf",27.510,289550
+"IGLD","First Trust Cboe Vest Gold Strategy Target Income ETF","AMEX","","",95.3,"etf",27.220,156729
+"IHE","iShares U.S. Pharmaceuticals ETF","NYSE","","",90.8,"etf",86.060,35483
+"ILF","iShares Latin America 40 ETF","NYSE","","",93.0,"etf",34.230,1809921
+"INBX","Inhibrx Inc.","NASD","Health Care","Biotechnology",96.1,"sml",69.710,119406
+"INFL","Horizon Kinetics Inflation Beneficiaries ETF","AMEX","","",94.7,"etf",52.800,563383
+"INNV","InnovAge Holding Corp.","NASD","Health Care","Health Care Providers",93.4,"sml",8.520,334676
+"IYM","iShares U.S. Basic Materials ETF","NYSE","","",90.6,"etf",174.560,28002
+"KGLD","Kurv Gold Enhanced Income ETF","AMEX","","",97.6,"etf",34.840,24870
+"KOD","Kodiak Sciences Inc.","NASD","Health Care","Biotechnology",96.4,"sml",23.850,781470
+"KYMR","Kymera Therapeutics Inc.","NASD","Health Care","Biotechnology",91.4,"mid",81.210,531035
+"LAR","Lithium Argentina AG","NYSE","Materials","General Mining",94.1,"sml",6.630,1289366
+"LITP","Sprott Lithium Miners ETF","NASD","","",99.2,"etf",12.510,21675
+"LPCN","Lipocine Inc.","NASD","Health Care","Pharmaceuticals",96.3,"sml",7.670,114261
+"LUNMF","Lundin Mining Corp.","OTCMKT","Materials","Nonferrous Metals",95.9,"mid",24.860,207659
+"METL","Sprott Active Metals & Miners ETF","NASD","","",93.3,"etf",27.434,23767
+"MISL","First Trust Indxx Aerospace & Defense ETF","AMEX","","",92.6,"etf",47.900,119499
+"MOOD","Relative Sentiment Tactical Allocation ETF","NASD","","",90.7,"etf",41.700,18668
+"NEWP","New Pacific Metals Corp.","AMEX","Materials","General Mining",93.7,"sml",4.130,880263
+"NEXA","Nexa Resources S.A.","NYSE","Materials","General Mining",95.0,"sml",11.160,440393
+"NGD","New Gold Inc.","AMEX","Materials","Gold Mining",91.5,"lrg",10.340,11636711
+"NMRA","Neumora Therapeutics Inc.","NASD","Health Care","Pharmaceuticals",90.1,"sml",2.830,474645
+"OII","Oceaneering Intl, Inc.","NYSE","Energy","Oil Equipment & Services",90.2,"mid",34.550,1048334
+"OMER","Omeros Corp.","NASD","Health Care","Pharmaceuticals",96.8,"sml",11.270,631030
+"OUNZ","Van Eck Merk Gold Trust","AMEX","","",96.8,"etf",48.080,714847
+"PALL","abrdn Physical Palladium Shares ETF","NYSE","","",94.3,"etf",145.850,93716
+"PCVX","Vaxcyte Inc.","NASD","Health Care","Biotechnology",91.5,"mid",55.480,876177
+"PEPG","PepGen Inc.","NASD","Health Care","Pharmaceuticals",95.1,"sml",5.090,1513302
+"PICK","iShares MSCI Global Metals & Mining Producers ETF","AMEX","","",95.0,"etf",56.580,399097
+"PPTA","Perpetua Resources Corp.","NASD","Materials","Gold Mining",94.3,"mid",30.670,1033787
+"PRAX","Praxis Precision Medicines Inc.","NASD","Health Care","Biotechnology",99.6,"mid",303.380,218388
+"PVLA","Palvella Therapeutics Inc.","NASD","Health Care","Biotechnology",97.0,"sml",120.800,382204
+"PXJ","Invesco Dynamic Oil & Gas Services ETF","NYSE","","",99.0,"etf",39.840,487155
+"QNC","Quantum eMotion Inc.","AMEX","","",95.9,"sml",2.560,1018462
+"REMX","VanEck Rare Earth and Strategic Metals ETF","NYSE","","",98.9,"etf",90.120,731085
+"RING","iShares MSCI Global Gold Miners ETF","NASD","","",96.4,"etf",81.680,142017
+"SCCO","Southern Copper Corp.","NYSE","Materials","Nonferrous Metals",91.6,"lrg",177.020,1139132
+"SETH","ProShares Short Ether Strategy ETF","AMEX","","",90.7,"etf",44.690,37521
+"SETM","Sprott Critical Materials ETF","NASD","","",98.1,"etf",33.430,227345
+"SGDJ","Sprott Junior Gold Miners ETF","AMEX","","",99.3,"etf",94.060,44777
+"SGDM","Sprott Gold Miners ETF","AMEX","","",96.7,"etf",78.320,50365
+"SGML","Sigma Lithium Corp.","NASD","Materials","Nonferrous Metals",91.6,"sml",11.610,1284031
+"SGOL","abrdn Physical Gold Shares ETF","NYSE","","",96.9,"etf",47.620,3447514
+"SII","Sprott Inc.","NYSE","Financial","Asset Managers",97.8,"mid",150.060,127520
+"SIL","Global X Silver Miners ETF","NYSE","","",97.7,"etf",94.210,1166019
+"SILJ","Amplify Junior Silver Miners ETF","AMEX","","",98.9,"etf",31.530,4756309
+"SIVR","abrdn Physical Silver Shares ETF","NYSE","","",99.6,"etf",75.260,1938565
+"SKE","Skeena Resources Limited","NYSE","Materials","Gold Mining",90.6,"mid",29.640,755423
+"SKYT","SkyWater Technology Inc.","NASD","Technology","Semiconductors",96.1,"sml",27.680,1570971
+"SLJY","Amplify SILJ Covered Call ETF","AMEX","","",95.8,"etf",35.459,19553
+"SLV","iShares Silver Trust","NYSE","","",99.6,"etf",71.660,32775286
+"SLVP","iShares MSCI Global Silver Miners ETF","AMEX","","",97.5,"etf",36.960,266265
+"SLVR","Sprott Silver Miners & Physical Silver ETF","NASD","","",99.2,"etf",61.860,250030
+"SLX","VanEck Steel ETF","NYSE","","",91.9,"etf",90.420,37083
+"SND","Smart Sand, Inc.","NASD","Materials","General Mining",93.9,"sml",4.080,352443
+"SVM","Silvercorp Metals, Inc.","AMEX","Materials","Nonferrous Metals",96.4,"mid",10.840,3422165
+"TGB","Taseko Mines Ltd.","AMEX","Materials","General Mining",92.0,"mid",6.690,4101949
+"TII","Titan Mining Corp.","AMEX","","",94.6,"sml",3.330,270938
+"TRX","TRX Gold Corporation","AMEX","Materials","Gold Mining",98.2,"sml",1.600,3164811
+"TSMY","YieldMax TSM Option Income Strategy ETF","AMEX","","",93.9,"etf",16,2548541
+"URNJ","Sprott Junior Uranium Miners ETF","NASD","","",93.1,"etf",30.440,371951
+"URNM","Sprott Funds Uranium Mining ETF","AMEX","","",93.5,"etf",65.050,614275
+"USAS","Americas Gold and Silver Corp.","AMEX","Materials","General Mining",98.1,"mid",7,4249401
+"WVE","Wave Life Sciences Ltd.","NASD","Health Care","Biotechnology",91.1,"mid",12,2063769
+"ZIM","Zim Integrated Shipping Services Ltd.","NYSE","Industrial","Marine Transportation",96.1,"mid",27.410,1754290
+"ZURA","Zura Bio Ltd.","NASD","Health Care","Pharmaceuticals",98.2,"sml",6,522849
